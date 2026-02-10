@@ -1,2 +1,77 @@
-# Desviaci-n-Sectorial-de-la-Inversi-n
-Desviación Sectorial de la Inversión
+# Desviación Sectorial de la Inversión
+
+ADX Individual vs ADX Sectorial
+
+Este proyecto implementa una consulta SQL que identifica acciones con una tendencia excepcionalmente fuerte dentro de sectores estructuralmente débiles o laterales.
+
+La señal busca aislar fortaleza individual real, separándola del ruido sectorial.
+
+## 🧠Idea central
+
+Normalmente se asume que:
+- si un sector es débil, sus acciones también lo son
+- la tendencia viene “de arriba hacia abajo”
+
+Este enfoque rompe esa lógica:
+- Algunas acciones no siguen al sector: se defienden solas.
+
+Cuando un activo muestra un ADX muy alto mientras su sector carece de tendencia, suele indicar:
+- demanda idiosincrática
+- flujo defensivo
+- liderazgo silencioso
+
+## 📊Valor de negocio
+
+Identifica outliers positivos
+
+Útil para:
+- stock picking defensivo
+- rotación intra-sectorial
+- estrategias long selectivas en mercados laterales
+- Reduce dependencia del ciclo sectorial
+
+## 🗄️Estructura de datos esperada
+
+- tickers
+- campo	descripción
+- ticker_id	Identificador del activo
+- sector	Sector económico
+- indicadores_tecnicos
+- campo	descripción
+- ticker_id	Identificador
+- fecha	Fecha
+- adx_14	ADX de 14 períodos
+
+## ⚙️Lógica de la consulta
+
+- Calcula el ADX promedio del sector
+- Filtra sectores con tendencia débil o lateral (ADX < 20)
+
+Dentro de esos sectores, identifica acciones con:
+- ADX individual > 40
+- Ordena por fortaleza individual descendente
+
+## 🔎Interpretación de resultados
+
+- ADX alto → tendencia fuerte y sostenida
+- Sector sin tendencia → ausencia de viento de cola
+
+Conclusión:
+- la acción lidera por mérito propio
+- suele actuar como refugio relativo
+
+## 🚀Posibles extensiones
+
+- Confirmar con RSI > 50
+- Analizar persistencia del ADX alto
+- Comparar performance vs ETF sectorial
+- Detectar rotación temprana de capital
+
+## 📝Notas finales
+
+- Señal robusta en mercados inciertos
+- No depende de momentum general
+- Excelente complemento de análisis sectorial clásico
+
+## 👤Autora
+Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
