@@ -75,3 +75,82 @@ Conclusión:
 
 ## 👤Autora
 Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
+
+***
+📊 A veces, la mejor oportunidad… está donde nadie está mirando.
+
+---
+
+¿Qué pasa cuando:
+
+* 📉 Un sector entero está débil (sin tendencia)
+* 📈 Pero una sola acción dentro de ese sector muestra una tendencia MUY fuerte
+
+---
+
+Eso fue lo que analicé:
+
+👉 ADX individual vs ADX sectorial
+
+Buscando casos donde:
+
+* 🔴 ADX del sector < 20 → sin tendencia clara
+* 🔵 ADX del activo > 40 → tendencia muy fuerte
+
+---
+
+💡 ¿Qué significa esto?
+
+No es lo normal.
+
+👉 Es una **desviación estructural**
+
+Mientras el sector no ofrece oportunidades claras…
+
+* Esa acción se mueve con fuerza
+* Tiene dirección
+* Atrae capital
+
+---
+
+🧠 Insight clave:
+
+No todas las oportunidades están en sectores fuertes.
+
+👉 A veces están en *outliers dentro de sectores débiles*
+
+---
+
+📈 ¿Qué puede haber detrás?
+
+* Empresas defensivas
+* Ventajas competitivas específicas
+* Narrativas propias (no sectoriales)
+* Flujo institucional selectivo
+
+---
+
+🚀 Aplicaciones:
+
+* Stock picking más preciso
+* Estrategias long/short (long outlier, short sector)
+* Detección de líderes ocultos
+* Features para modelos cuantitativos
+
+---
+
+🧠 Takeaway:
+
+El mercado no se mueve en bloque.
+
+👉 Siempre hay excepciones…
+y ahí suele estar la oportunidad.
+
+---
+
+Estoy explorando insights combinando SQL + análisis cuantitativo para detectar este tipo de patrones.
+
+Si te interesa este enfoque, conversemos 👇
+
+#DataScience #Quant #Finance #Trading #MachineLearning #SQL #Investing
+
